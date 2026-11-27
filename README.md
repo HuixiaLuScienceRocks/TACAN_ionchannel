@@ -1,9 +1,18 @@
 # In this repository, we provide essential files for a manuscript:
 
+
 ## Investigation of a novel pressure-sensitized TACAN structure under high-threshold system pressure
 
-by Huixia Lu*, Jordi Marti, Buyong Ma, and Xuekui Yu*
+by Huixia Lu¹*, Jordi Marti¹, Buyong Ma², and Xuekui Yu³⁴*
 
+  1.Department of Physics, Universitat Politècnica de Catalunya-Barcelona Tech (UPC), 08034, Barcelona, Spain
+
+2. Department of Pharmacy, Shanghai Jiao Tong University, 800 Dongchuan Road, Shangai, 200240, Shangai, China 
+
+3. Cryo-Electron Microscopy Research Center, The CAS Key Laboratory of Receptor Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, 201203, China.
+
+4. University of Chinese Academy of Sciences, Beijing, 100049, China
+   
 #### Simulating packages used in this work for conducting MD simulations:
 
 ##### AMBER20 and GROMACS packages utilizing the CHARMM36m force field
