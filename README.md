@@ -7,12 +7,13 @@ by Huixia Lu¹*, Zhen Wang², Jordi Marti¹, Buyong Ma³, and Xuekui Yu²⁴*
 
   1.Department of Physics, Universitat Politècnica de Catalunya-Barcelona Tech (UPC), 08034, Barcelona, Spain
 
-2. Department of Pharmacy, Shanghai Jiao Tong University, 800 Dongchuan Road, Shangai, 200240, Shangai, China 
+  2. Cryo-Electron Microscopy Research Center, The CAS Key Laboratory of Receptor Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, 201203, China.
 
-3. Cryo-Electron Microscopy Research Center, The CAS Key Laboratory of Receptor Research, Shanghai Institute of Materia Medica, Chinese Academy of Sciences, Shanghai, 201203, China.
+  3.Department of Pharmacy, Shanghai Jiao Tong University, 800 Dongchuan Road, Shangai, 200240, Shangai, China
 
-4. University of Chinese Academy of Sciences, Beijing, 100049, China
-   
+  4. University of Chinese Academy of Sciences, Beijing, 100049, China
+
+
 #### Simulating packages used in this work for conducting MD simulations:
 
 ##### AMBER20 and GROMACS packages utilizing the CHARMM36m force field
