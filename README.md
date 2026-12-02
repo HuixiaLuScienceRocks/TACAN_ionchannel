@@ -3,7 +3,7 @@
 
 ## Investigation of a novel pressure-sensitized TACAN structure under high-threshold system pressure
 
-by Huixia Lu¹*, Zhen Wang², Jordi Marti¹, Buyong Ma³, and Xuekui Yu²⁴*
+by Huixia Lu¹, Zhen Wang², Jordi Marti¹, Buyong Ma³, and Xuekui Yu²⁴
 
   1.Department of Physics, Universitat Politècnica de Catalunya-Barcelona Tech (UPC), 08034, Barcelona, Spain
 
