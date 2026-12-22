@@ -13,6 +13,7 @@ by Huixia Lu¹, Zhen Wang², Fengying Fan, Lili Dong, Qingxia Wang, Yue Zhou, Ro
 
   4. University of Chinese Academy of Sciences, Beijing, 100049, China
 
+bioRxiv preprint doi: https://doi.org/10.1101/2021.10.11.463882
 
 #### Simulating packages used in this work for conducting MD simulations:
 
